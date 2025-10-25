@@ -1,0 +1,10 @@
+<main>
+    <div class="content-box">
+        <div class="card-information">
+            <h2>{{commitment?.title ? commitment?.title : "Algum titulo"}}</h2>
+            <p>{{commitment?.description ? commitment?.description : "Alguma descrição"}}</p>
+            <p>{{commitment?.data ? commitment?.data : "Alguma data"}}</p>
+        </div>
+        <button (click)="back()">Voltar</button>
+    </div>
+</main>
